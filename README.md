@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Acuity Scheduling is an online appointment scheduling platform (a Squarespace product) used by service businesses, coaches, and practitioners to manage client bookings, calendars, intake forms, payments, and reminders. The Acuity REST API provides programmatic access to appointments, appointment types, clients, calendars, availability, forms, and webhooks at acuityscheduling.com/api/v1. Authentication uses HTTP Basic Auth (User ID + API Key) for single accounts or OAuth 2.0 for multi-tenant applications.
+Acuity Scheduling is a cloud‑based online appointment and client management platform owned by Squarespace. It enables service‑based businesses, coaches, and health‑care practitioners to publish booking pages, collect client information through intake forms, accept payments, and send automated reminders. The public REST API gives developers programmatic control over appointments, appointment types, client records, calendars, availability, and webhook subscriptions. The API supports HTTP Basic authentication (User ID plus API key) for single‑tenant accounts and OAuth 2.0 for multi‑tenant integrations, allowing seamless integration with external CRMs, calendars, and payment processors.
 
 **Areas:** Appointment Scheduling · Booking · Calendar · Scheduling · Squarespace
 
@@ -83,6 +83,12 @@ Everything profiled for Acuity Scheduling is published on APIs.io rather than in
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Acuity Scheduling Webhooks](https://apis.io/asyncapis/acuity-scheduling/acuity-scheduling-webhooks/)
 
 #### Agentic access (1)
 
@@ -121,29 +127,39 @@ Authentication, trust centre, and vulnerability disclosure.
 - [Acuity Scheduling Authentication](https://apis.io/security/acuity-scheduling/acuity-scheduling-authentication/)
 - [Acuity Scheduling Domain Security](https://apis.io/security/acuity-scheduling/acuity-scheduling-domain-security/)
 
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Acuity Scheduling Plans Pricing](https://apis.io/plans/acuity-scheduling/acuity-scheduling-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://acuityscheduling.com)
 - [Documentation](https://developers.acuityscheduling.com)
+- [Getting started](https://developers.acuityscheduling.com/docs/getting-started)
 - [Pricing](https://acuityscheduling.com/signup.php)
+- [Support](https://help.acuityscheduling.com/)
 - [Blog](https://www.acuityscheduling.com/learn)
+- [GitHub](https://github.com/AcuityScheduling)
+- [Status](https://status.acuityscheduling.com/)
 
 ## API Evangelist rating
 
-**Kin Score 29.6** — thin · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 28.6** — thin · rubric 0.25.0 · scored 2026-10-23
 
 | Facet | Score |
 |---|---|
 | Discoverability | 64.3 |
 | Contract quality | 50.5 |
-| Contract governance | 13.6 |
+| Contract governance | 0.0 |
 | Operational transparency | 0.0 |
-| Developer ergonomics | 35.7 |
-| Access clarity | 19.1 |
+| Developer ergonomics | 29.8 |
+| Access clarity | 23.7 |
 
-**Agent readiness 24.0** — agent-aware
+**Agent readiness 24.5** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -168,12 +184,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
-| MCP Tool Quality | na |
-| Onboarding Descriptor | — |
-| Dns Aid Index | na |
-| Markdown Negotiation | na |
 
-**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/acuity-scheduling/](https://apis.io/providers/acuity-scheduling/).
 
